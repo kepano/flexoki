@@ -23,6 +23,7 @@ Flexoki is available for the following apps and tools.
 - [fish](https://github.com/kepano/flexoki/tree/main/fish) by @Orest58008
 - Ghostty (built-in)
 - [Helix](https://github.com/kepano/flexoki/tree/main/helix) by @apcamargo
+- [Herdr](https://github.com/nertzy/herdr-flexoki) by @nertzy
 - [IntelliJ](https://github.com/kepano/flexoki/tree/main/intellij) by @annoyingmouse
 - [iTerm2](https://github.com/kepano/flexoki/tree/main/iterm2) by @techvlad and @pingiun
 - [Kitty](https://github.com/kepano/flexoki/tree/main/kitty) by @peterjbachman
